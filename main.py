@@ -11,8 +11,6 @@ titel = "WeatherApp"
 window.title(titel)
 
 
-
-url = "c57b49fe0e44feb3bf8e8d485e6d90c6"
 params = {
     "q" : "lahore",
     "appid" : "c57b49fe0e44feb3bf8e8d485e6d90c6",
